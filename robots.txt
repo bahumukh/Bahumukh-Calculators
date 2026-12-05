@@ -2,4 +2,7 @@ User-agent: *
 Allow: /
 Disallow: /*?*
 
+# Public calculator pages and llms.txt are intentionally crawlable.
+# Do not add AI or search crawlers to a disallow rule unless the site owner changes this policy.
+
 Sitemap: https://calculators.bahumukh.com/sitemap.xml
